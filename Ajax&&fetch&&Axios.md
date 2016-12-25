@@ -1,63 +1,63 @@
 # JQ中自定义 Ajax 封装
 >1.利用jQ封装
 
->  var param=JSON.stringfy{
+>var param=JSON.stringfy{
 
->          向后台传送的值
+        向后台传送的值
 
-> }；
+}；
 
- >  function myAjax(param, api_url) {
+  function myAjax(param, api_url) {
 
- >  var obj_return;
+  var obj_return;
 
-  >  var token = getUrlParam("token");
+   var token = getUrlParam("token");
 
-  >  if(token==null||token==""){
+   if(token==null||token==""){
 
-   > 	token=sessionStorage.getItem("token");
+    	token=sessionStorage.getItem("token");
 
-  >  }
+    }
 
-   > console.log(Server_Ip + api_url);
+    console.log(Server_Ip + api_url);
 
-   > $.ajax({
+    $.ajax({
 
-    >   url: Server_Ip + api_url,
+       url: Server_Ip + api_url,
 
-    >    type: "POST",
+        type: "POST",
 
-    >     async: false,
+        async: false,
 
-    >     dataType: "json",
+        dataType: "json",
 
-    >     contentType: "application/json",
+        contentType: "application/json",
 
-    >     data: param,
+         data: param,
 
-    >     headers: {
+         headers: {
 
-     >        "token": token
+             "token": token
 
-     >    },
+         },
 
-      >   timeout: 10000, //超时时间设置为10秒；
+         timeout: 10000, //超时时间设置为10秒；
 
-     >    success: function(data) {
+         success: function(data) {
 
-      >       obj_return = data;
+             obj_return = data;
 
-      >   },
+         },
 
-     >    error: function(xhr, type, errorThrown) {
+         error: function(xhr, type, errorThrown) {
 
-      >       alert(errorThrown);
+             alert(errorThrown);
 
-    >     }
+       }
 
-   >  });
+    });
 
-  >   return obj_return;
+     return obj_return;
 
 >}
 
