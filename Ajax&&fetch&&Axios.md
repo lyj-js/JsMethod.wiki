@@ -1,6 +1,6 @@
 # JQ中自定义 Ajax 封装
->
-  >function myAjax(param, api_url) {
+>1.利用jQ封装
+  function myAjax(param, api_url) {
    var obj_return;
     var token = getUrlParam("token");
 
