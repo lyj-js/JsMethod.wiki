@@ -9,11 +9,11 @@ var param=JSON.stringfy{
 
   function myAjax(param, api_url) {
 
-      var obj_return;
+       var obj_return;
 
        var token = getUrlParam("token");
 
-   if(token==null||token==""){
+       if(token==null||token==""){
 
     	token=sessionStorage.getItem("token");
 
