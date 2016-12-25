@@ -1,13 +1,13 @@
 # JQ中自定义 Ajax 封装
 1.利用jQ封装
 
-var param=JSON.stringfy{
+   var param=JSON.stringfy{
 
         向后台传送的值
 
-}；
-
-  function myAjax(param, api_url) {
+   }；
+ 
+   function myAjax(param, api_url) {
 
        var obj_return;
 
