@@ -1,7 +1,7 @@
 # JQ中自定义 Ajax 封装
 >1.利用jQ封装
 
-  function myAjax(param, api_url) {
+  >function myAjax(param, api_url) {
    var obj_return;
     var token = getUrlParam("token");
 
@@ -28,6 +28,6 @@
         }
     });
     return obj_return;
-}
+>}
 # 原生Ajax封装
 
