@@ -86,7 +86,7 @@
   
 #最新Ajax技术 fetch
 ##  promise
-   >Promise 对象用于延迟(deferred) 计算和异步(asynchronous ) 计算。 一个 Promise 对象代表着一个还未完成，但预期将来会完成的操作。主要使用它处理回调黑洞。
+   >Promise 对象用于延迟(deferred) 计算和异步(asynchronous ) 计算。 一个 Promise 对象代表着一个还未完成，但预期将来会完成的操作。    主要使用它处理回调黑洞。
 
 ## ajax
 
@@ -172,36 +172,35 @@
 >method = GET / POST / PUT / DELETE / HEAD
 
 ## headers
-
 >设置请求头信息，使用 Headers 对象
 
-  let headers = new Headers({
+   let headers = new Headers({
 
      'Content-Type': 'text/plain'
 
-  });
+   });
 
 ## mode
 
-    请求的模式，主要用于跨域设置
+     请求的模式，主要用于跨域设置
 
     mode = cors / no-cors / same-origin
 
-    cors : 跨域
+     cors : 跨域
+ 
+     no-cors : 不跨域
 
-   no-cors : 不跨域
-
-  same-origin : 同源
+     same-origin : 同源
 
 ## credentials
 
-   需要向服务器发送 cookie 时设置
+     需要向服务器发送 cookie 时设置
 
-   credentials = omit / same-origin
+     credentials = omit / same-origin
 
-   omit : 省略
+     omit : 省略
 
-   same-origin : 发送同源 cookie
+     same-origin : 发送同源 cookie
 
 ## cache
 
@@ -259,7 +258,7 @@
 
 >fetch 提供了一个 json 方法将数据转换为 json 格式
 
-   fetch(url)
+      fetch(url)
 
       .then((response) => {
 
@@ -267,7 +266,7 @@
 
          return response.json();
 
-     })
+        })
 
      .then((result) => {
 
