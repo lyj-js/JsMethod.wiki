@@ -30,7 +30,7 @@
        }
     });
      return obj_return;
->}
+}
 
 # 原生Ajax封装
 
