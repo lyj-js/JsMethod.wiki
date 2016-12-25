@@ -1,11 +1,16 @@
 # JQ中自定义 Ajax 封装
 >1.利用jQ封装
 
->var param=JSON.stringfy{
->        向后台传送的值
->}；
->  function myAjax(param, api_url) {
+var param=JSON.stringfy{
+
+        向后台传送的值
+
+}；
+
+  function myAjax(param, api_url) {
+
       var obj_return;
+
        var token = getUrlParam("token");
    if(token==null||token==""){
     	token=sessionStorage.getItem("token");
