@@ -2,19 +2,21 @@
 >1.利用jQ封装
 
 >  var param=JSON.stringfy{
-         向后台传送的值
-}；
-   function myAjax(param, api_url) {
-   var obj_return;
-    var token = getUrlParam("token");
 
-    if(token==null||token==""){
-    	token=sessionStorage.getItem("token");
-    }
-    console.log(Server_Ip + api_url);
-    $.ajax({
-       url: Server_Ip + api_url,
-        type: "POST",
+         向后台传送的值
+
+}；
+ >  function myAjax(param, api_url) {
+ >  var obj_return;
+  >  var token = getUrlParam("token");
+
+  >  if(token==null||token==""){
+   > 	token=sessionStorage.getItem("token");
+  >  }
+   > console.log(Server_Ip + api_url);
+   > $.ajax({
+    >   url: Server_Ip + api_url,
+    >    type: "POST",
         async: false,
         dataType: "json",
         contentType: "application/json",
